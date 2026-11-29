@@ -1,1 +1,3 @@
 # Simple-Hint-System
+
+Hello (:
