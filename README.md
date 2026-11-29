@@ -20,3 +20,6 @@ A simple text box will appear on the screen when the player character overlaps w
 - custom bounds for the overlap box
 - and more!
 
+I tried to make it as customizable as possible so that you can use it for whatever purpose you want, E.G: a dialogue box. 
+
+Get creative with it and have fun! 
