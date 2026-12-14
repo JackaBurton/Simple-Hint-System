@@ -24,4 +24,4 @@ I tried to make it as customizable as possible so that you can use it for whatev
 
 Get creative with it and have fun! 
 
-(Full Documentation coming soon) 
+# Full Documentation on Wiki! 
